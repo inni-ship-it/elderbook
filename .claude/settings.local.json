@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(head:*)",
+      "Bash(docker info:*)",
+      "Bash(cd /c/Users/cursist/elderbook/elderbook && mvn quarkus:dev 2>&1)"
+    ]
+  }
+}
